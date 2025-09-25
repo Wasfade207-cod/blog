@@ -1,0 +1,229 @@
+body{
+    margin: 0 auto;
+    padding: 0px;
+}
+.foto{
+    display: flex;
+    padding: 12px;
+    margin: 0;
+    background-color: #5c856bcb ;
+}
+.foto div{
+    width: 90px;
+    height: 90px;
+}
+.onglets li:hover{
+    border-top: 2px solid #5c856bcb;
+    transform: scale(1.1);
+}
+.reas{
+    transition: background-color 0.3s ease;
+}
+
+.reas.liked{
+    background-color: rgb(71, 71, 237);
+}
+.foto h2{
+    flex: 3;
+    text-align: center;
+}
+.abn.ad{
+    background-color: red;
+}
+.me{
+    display: flex;
+    gap: 25px;
+}
+.posts{
+    gap: 14px;
+    display:flex;
+    margin-top : 14px;
+    margin-bottom: 14px;
+    flex-direction: column;
+}
+.sect{
+    width:400px;
+    margin: 0 auto;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+}
+.sect h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+.des div{
+    width: 400px;
+    margin: 0px;
+}
+.des div img{
+    width: 90%;
+    border-radius: 8px;
+}
+.sol ul{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.des{
+    text-align: center;
+}
+.me .tof{
+    width: 35px;
+    height: 35px;
+}
+.tof img{
+    width: 100%;
+    border-radius: 50%;
+}
+.lik{
+    display: flex;
+    gap: 8px;
+}
+.lik div{
+    display: flex;
+}
+.foto div img{
+    width: 100%;
+    border-radius: 7px;
+}
+button{
+    cursor: pointer;
+}
+header div button{
+    display: none;
+}
+.lik button{
+    background-color: white;
+    border: none;
+    border-radius: 50px;
+    margin: 1px;
+}
+.me button{
+    border-radius: 50px;
+    background-color: white;
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+ul li{
+    list-style-type: none;
+    transition: transform 0.3s ease;
+}
+li a{
+    text-decoration: none;
+    color: black;
+}
+nav{
+    background-color: #15803D;
+    padding: 12px;
+}
+footer{
+    background-color: #1A1E22;
+    color: white;
+    padding: 7px;
+}
+
+footer a{
+    color: white;
+}
+@media (max-width: 760px){
+    body{
+        padding: 0px;
+        margin: 0 auto;
+    }
+    nav{
+        padding: 0px;
+        width: 200px;
+        background-color: white;
+    }
+    nav ul{
+        display: none;
+    }
+    .posts{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    #burgger{
+        display: block;
+        background-color: rgba(53, 53, 231, 0.7);
+    }
+    .onglets li:hover{
+    border-bottom: 2px solid #5c856bcb;
+    transform: scale(1.1);
+}
+    nav ul.show{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    footer ul{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 400px){
+    body{
+        padding: 0px;
+        margin: 0 auto;
+    }
+    nav{
+        padding: 0px;
+        width: 200px;
+        background-color: white;
+    }
+    nav ul{
+        display: none;
+    }
+    .posts{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    #burgger{
+        display: block;
+        background-color: rgba(53, 53, 231, 0.7);
+    }
+    .sect{
+        width:95vw;
+        margin: 0 auto;
+        border: 2px solid #ddd;
+        border-radius: 12px;
+    }
+    .des div{
+        width: 100%;
+        margin: 0px;
+    }
+    .des div img{
+        width: 90%;
+        border-radius: 8px;
+    }
+    header h2{
+        font-size: 20px;
+    }
+    .onglets li:hover{
+    border-bottom: 2px solid #5c856bcb;
+    transform: scale(1.1);
+}
+    nav ul.show{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    footer ul{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+/*Difficulté quand j'applique un over en dehors de responsive et bien cela s'applique sur la version hover*/
